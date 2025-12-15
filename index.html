@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fa-IR" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>MonGi | اتاق پرو مجازی لباس با هوش مصنوعی</title>
+    <meta name="description" content="اولین پلتفرم پرو مجازی لباس در ایران. در MonGi با استفاده از هوش مصنوعی، لباس‌ها را آنلاین پرو کنید، استایل خود را بسازید و با اطمینان خرید کنید. مشاوره هوشمند مد و فشن." />
+    <meta name="keywords" content="پرو مجازی, هوش مصنوعی لباس, خرید لباس, مد و فشن, MonGi, استایلیست هوشمند, virtual try-on, خرید آنلاین لباس, لباس زنانه, لباس مردانه" />
+    <meta name="author" content="MonGi AI Fashion" />
+    <meta name="theme-color" content="#f97316" />
+    <link rel="canonical" href="https://mongi.style/" />
+
+    <!-- Open Graph / Facebook / Telegram / Instagram -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mongi.style/" />
+    <meta property="og:title" content="MonGi | اتاق پرو مجازی لباس" />
+    <meta property="og:description" content="لباس‌ها را قبل از خرید با هوش مصنوعی پرو کنید! تجربه جدید خرید آنلاین با MonGi." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1200" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:site_name" content="MonGi Virtual Style" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://mongi.style/" />
+    <meta property="twitter:title" content="MonGi | اتاق پرو مجازی لباس" />
+    <meta property="twitter:description" content="لباس‌ها را قبل از خرید با هوش مصنوعی پرو کنید! تجربه جدید خرید آنلاین با MonGi." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1200" />
+
+    <!-- Structured Data (JSON-LD) for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "FashionStore",
+          "name": "MonGi",
+          "image": "https://mongi.style/logo.png",
+          "description": "پلتفرم هوشمند پرو مجازی لباس با تکنولوژی هوش مصنوعی",
+          "url": "https://mongi.style",
+          "telephone": "021-88889999",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Virtual HQ",
+            "addressLocality": "Tehran",
+            "addressCountry": "IR"
+          },
+          "priceRange": "$$"
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "MonGi Virtual Try-On",
+          "applicationCategory": "FashionApplication",
+          "operatingSystem": "Web",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "IRR"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Performance Hints -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Vazirmatn', sans-serif;
+        background-color: #f8fafc;
+        overflow-x: hidden;
+      }
+      .font-serif-brand {
+        font-family: 'Playfair Display', serif;
+      }
+      .font-logo {
+        font-family: 'Cinzel', serif;
+      }
+      
+      /* Animated Background Blobs */
+      .blob {
+        position: absolute;
+        filter: blur(80px);
+        z-index: -1;
+        opacity: 0.6;
+        animation: floatBlob 10s infinite alternate cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      @keyframes floatBlob {
+        0% { transform: translate(0, 0) scale(1); }
+        100% { transform: translate(20px, -20px) scale(1.1); }
+      }
+
+      /* Glassmorphism */
+      .glass-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+      .glass-nav {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(0,0,0,0.05);
+      }
+      
+      .glass-dark {
+        background: rgba(15, 23, 42, 0.6); 
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255,255,255,0.1);
+      }
+
+      /* Creative Letter Reveal */
+      @keyframes creativeReveal {
+        0% { 
+          opacity: 0; 
+          transform: translateY(40px) scale(0.5) rotate(-20deg); 
+          filter: blur(20px); 
+        }
+        60% {
+           transform: translateY(-10px) scale(1.1) rotate(5deg);
+        }
+        100% { 
+          opacity: 1; 
+          transform: translateY(0) scale(1) rotate(0); 
+          filter: blur(0); 
+        }
+      }
+
+      .mong-letter {
+        display: inline-block;
+        opacity: 0;
+      }
+
+      .mong-letter.visible {
+        animation: creativeReveal 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+      }
+      
+      .animate-fade-in {
+        animation: fadeIn 0.8s ease-out forwards;
+      }
+      .animate-fade-up {
+        opacity: 0;
+        animation: fadeUp 0.8s ease-out forwards;
+      }
+      .delay-100 { animation-delay: 0.1s; }
+      .delay-200 { animation-delay: 0.2s; }
+      .delay-300 { animation-delay: 0.3s; }
+
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      /* Scanner Animation */
+      @keyframes scan {
+        0% { top: 0%; opacity: 0; }
+        10% { opacity: 1; box-shadow: 0 0 15px #f97316; }
+        90% { opacity: 1; box-shadow: 0 0 15px #10b981; }
+        100% { top: 100%; opacity: 0; }
+      }
+      .animate-scan {
+        animation: scan 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        background: linear-gradient(to right, transparent, #f97316, transparent);
+      }
+      
+      /* Reverse Spin */
+      @keyframes spin-reverse {
+        to { transform: rotate(-360deg); }
+      }
+      .animate-spin-reverse {
+        animation: spin-reverse 3s linear infinite;
+      }
+
+      /* Hover Glow */
+      .hover-glow {
+        transition: all 0.3s ease;
+      }
+      .hover-glow:hover {
+        box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+        transform: translateY(-5px);
+      }
+      
+      /* Progress Bar Animation */
+      @keyframes progress {
+        0% { transform: translateX(-100%); }
+        50% { transform: translateX(0%); }
+        100% { transform: translateX(100%); }
+      }
+      .animate-progress {
+        animation: progress 2s infinite linear;
+      }
+      
+      .animate-slide-in-right {
+        animation: slideInRight 0.3s ease-out forwards;
+      }
+      @keyframes slideInRight {
+        from { transform: translateX(100%); }
+        to { transform: translateX(0); }
+      }
+
+      /* Production Line Animation */
+      @keyframes moveRight {
+        0% { left: -10%; opacity: 0; }
+        10% { opacity: 1; }
+        50% { transform: scale(1.2); } /* Highlight center */
+        90% { opacity: 1; }
+        100% { left: 110%; opacity: 0; }
+      }
+      .animate-conveyor {
+        position: absolute;
+        animation: moveRight 8s linear infinite;
+      }
+      /* Swap Icon at 50% screen width (approx 4s mark of 8s anim) */
+      @keyframes iconSwap1 {
+        0%, 45% { opacity: 1; transform: scale(1); }
+        50%, 100% { opacity: 0; transform: scale(0.5); }
+      }
+      @keyframes iconSwap2 {
+        0%, 45% { opacity: 0; transform: scale(0.5); }
+        50% { opacity: 1; transform: scale(1.2); }
+        55%, 100% { opacity: 1; transform: scale(1); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.0",
+    "react-dom/client": "https://aistudiocdn.com/react-dom@^19.2.0/client",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

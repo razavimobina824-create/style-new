@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Style AI",
+  "description": "A virtual try-on application using Gemini Nano Banana models. Features user, admin, and super-admin dashboards with role-based access control.",
+  "requestFramePermissions": []
+}
